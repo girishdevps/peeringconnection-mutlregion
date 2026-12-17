@@ -1,0 +1,35 @@
+
+# 🔐 AWS Credentials and Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials
+config
+
+# 🖥️ SSH Keys
+id_rsa
+id_ed25519
+*.ppk
+
+# 🐍 Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# 🖥️ System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# 📝 Temporary Files
+*.tmp
+*.bak
+
+# 🔒 Terraform (if used later)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
